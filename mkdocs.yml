@@ -1,0 +1,9 @@
+site_name: Australian pokies RTP and volatility
+site_description: Guide to an open CSV of 108 pokies played in Australia, with provider, published return, volatility and reel layout.
+site_author: PokiesLAB Team
+repo_url: https://github.com/PokiesLAB/australian-pokies-rtp-volatility
+theme: readthedocs
+nav:
+  - Overview: index.md
+  - Columns: columns.md
+  - Recipes: recipes.md
